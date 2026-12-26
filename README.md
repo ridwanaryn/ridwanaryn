@@ -108,15 +108,23 @@ End-to-end tabular machine learning study covering missing-value imputation, out
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=C9D1D9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=D0D7DE&title_color=111111&text_color=57606A&icon_color=111111" />
-  <img height="165" alt="ridwanaryn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=C9D1D9" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ridwanaryn&background=00000000&border=30363D&stroke=30363D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ridwanaryn&background=00000000&border=D0D7DE&stroke=D0D7DE&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=57606A&dates=57606A" />
+  <img height="165" alt="ridwanaryn GitHub streak and contributions" src="https://streak-stats.demolab.com/?user=ridwanaryn&background=00000000&border=30363D&stroke=30363D&ring=F0F6FC&fire=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridwanaryn&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridwanaryn&theme=github" />
+  <img height="165" alt="ridwanaryn GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ridwanaryn&theme=github_dark" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=D0D7DE&title_color=111111&text_color=57606A" />
-  <img height="165" alt="ridwanaryn top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridwanaryn&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridwanaryn&theme=github" />
+  <img height="165" alt="ridwanaryn top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ridwanaryn&theme=github_dark" />
 </picture>
 
 </div>
