@@ -1,16 +1,131 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ridwanaryn/ridwanaryn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.png" />
+  <img alt="Muhammad Ridwan Arrayyan — AI Engineer · Machine Learning &amp; Data" src="./assets/hero-banner-dark.png" width="100%" />
+</picture>
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-pulse-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/status-pulse-light.svg" />
+  <img alt="Final-year Informatics at Telkom University — Open to AI Engineer and Data Roles" src="./assets/status-pulse-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+### About
+
+I am **Muhammad Ridwan Arrayyan**, a final-year Informatics student at **Telkom University** (Indonesia) pursuing a career in **AI Engineering** and **Data**.
+
+My work centers on taking machine learning from exploration to disciplined evaluation and real-world software—fine-tuning Indonesian transformer models (**IndoBERT**), running walk-forward time-series forecasting with **PyTorch LSTM**, processing large-scale text datasets with **Apache Spark (PySpark)**, and building data-driven geospatial services with **PostGIS**.
+
+---
+
+### Focus Areas
+
+| NLP &amp; Deep Learning | Big Data &amp; Analytics | Data-Driven Systems |
+| :--- | :--- | :--- |
+| Transformer fine-tuning (IndoBERT), sentiment modeling, and PyTorch time-series forecasting with rigorous statistical validation. | Distributed data processing with PySpark, Parquet checkpointing, feature engineering (TF-IDF, VADER), and MLlib evaluation. | Production-oriented backends and spatial pipelines combining FastAPI, PostGIS, real-time ingestion, and Docker. |
+
+<div align="center">
+  <img src="./assets/divider-wave.svg" width="100%" alt="" />
+</div>
+
+### Selected Projects
+
+#### 01. [TLKM Stock Price Forecasting — IndoBERT + LSTM](https://github.com/ridwanaryn/tugas_akhir)
+`Final Thesis` · `PyTorch` · `Hugging Face` · `IndoBERT` · `LSTM` · `SciPy`
+
+Multi-modal forecasting pipeline predicting next-day `TLKM` closing prices by combining historical OHLCV data, causal **RSI-14**, and financial Twitter sentiment classified with a fine-tuned **`indobenchmark/indobert-base-p1`** model.
+- Fine-tuned IndoBERT achieved **80.98% accuracy** and **0.7946 macro-F1** on the test set (*Bullish* `0.8545`, *Bearish* `0.7898`, *Neutral* `0.7394`).
+- Evaluated LSTM scenarios using walk-forward validation (30-run random search, 10 seeds `42`–`51`) alongside **Diebold–Mariano** and binomial directional accuracy tests against a naive persistence baseline.
+
+#### 02. [Distributed Consumer Complaint Sentiment Pipeline](https://github.com/ridwanaryn/TugasBesarBigDATA)
+`Big Data` · `Apache Spark` · `PySpark` · `MLlib` · `Parquet` · `TF-IDF`
+
+Scalable analytics and NLP workflow over the CFPB **Consumer Complaint Database**, built with distributed Spark DataFrames instead of single-node in-memory processing.
+- Engineered Spark optimizations with `repartition()`, `persist()`, and Parquet checkpointing to accelerate iterative runs.
+- Combined **VADER** sentiment labeling, **TF-IDF** feature extraction, and Spark MLlib classification comparing **Logistic Regression** and **Random Forest**.
+
+#### 03. [GEOFENCE-ALERT — Real-Time Hazard Radius System](https://github.com/ridwanaryn/GEOFENCE-ALERT)
+`Systems & Data` · `PostGIS` · `TypeScript` · `Next.js 15` · `Flutter` · `Docker`
+
+Location-based automatic hazard warning platform turning passive **MAGMA Indonesia** and **BMKG TEWS** geological feeds into proactive geofenced alerts and a live GIS command center.
+- Demonstrates end-to-end data-driven engineering beyond notebooks: spatial indexing in **PostGIS**, real-time **Fastify + Socket.IO** event delivery, **Next.js 15 + Leaflet** web GIS, and mobile client integration.
+
+#### 04. [Classical Machine Learning Classification Benchmark](https://github.com/ridwanaryn/Tugas-Besar-Kecerdasan-Artificial)
+`ML Fundamentals` · `Python` · `Scikit-learn` · `Pandas` · `NumPy`
+
+End-to-end tabular machine learning study covering missing-value imputation, outlier handling, ordinal/one-hot encoding, and feature scaling.
+- Benchmarked **KNN**, **Logistic Regression**, **Naive Bayes**, and **Decision Trees** using accuracy, precision, recall, F1-score, and ROC-AUC.
+
+<div align="center">
+  <img src="./assets/divider-wave.svg" width="100%" alt="" />
+</div>
+
+### Tech Stack
+
+**AI &amp; Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=FFFFFF)
+![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=FFFFFF)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-18181B?style=flat-square&logo=huggingface&logoColor=FFFFFF)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-18181B?style=flat-square&logo=scikitlearn&logoColor=FFFFFF)
+![SciPy](https://img.shields.io/badge/SciPy-18181B?style=flat-square&logo=scipy&logoColor=FFFFFF)
+![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy&logoColor=FFFFFF)
+![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas&logoColor=FFFFFF)
+![Jupyter](https://img.shields.io/badge/Jupyter-18181B?style=flat-square&logo=jupyter&logoColor=FFFFFF)
+
+**Data &amp; Big Data**
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-18181B?style=flat-square&logo=apachespark&logoColor=FFFFFF)
+![Apache Parquet](https://img.shields.io/badge/Parquet%20%2F%20PyArrow-18181B?style=flat-square&logo=apache&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2F%20PostGIS-18181B?style=flat-square&logo=postgresql&logoColor=FFFFFF)
+![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=databricks&logoColor=FFFFFF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib%20%2F%20Seaborn-18181B?style=flat-square&logo=plotly&logoColor=FFFFFF)
+
+**Engineering &amp; Systems**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=FFFFFF)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=FFFFFF)
+![uv](https://img.shields.io/badge/uv-18181B?style=flat-square&logo=astral&logoColor=FFFFFF)
+
+<div align="center">
+  <img src="./assets/divider-wave.svg" width="100%" alt="" />
+</div>
+
+### GitHub Overview
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=D0D7DE&title_color=111111&text_color=57606A&icon_color=111111" />
+  <img height="165" alt="ridwanaryn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ridwanaryn&show_icons=true&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=C9D1D9" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=D0D7DE&title_color=111111&text_color=57606A" />
+  <img height="165" alt="ridwanaryn top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ridwanaryn&layout=compact&hide_border=false&bg_color=00000000&border_color=30363D&title_color=F0F6FC&text_color=8B949E" />
+</picture>
+
+</div>
+
+---
+
+### Connect
+
+Open to **AI Engineer**, **ML Engineer**, and **Data** opportunities, research collaborations, and engineering conversations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ridwanaryn-111111?style=flat-square&logo=linkedin&logoColor=FFFFFF)](https://id.linkedin.com/in/ridwanaryn)
+[![GitHub](https://img.shields.io/badge/GitHub-ridwanaryn-111111?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/ridwanaryn)

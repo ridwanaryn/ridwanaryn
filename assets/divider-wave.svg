@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" fill="none" role="img" aria-label="Minimalist monochrome animated divider">
+  <style>
+    @keyframes travel {
+      0% { transform: translateX(0px); opacity: 0; }
+      8% { opacity: 0.9; }
+      92% { opacity: 0.9; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .wave {
+      animation: breathe 4.8s ease-in-out infinite;
+    }
+    .node {
+      animation: travel 6s linear infinite;
+    }
+  </style>
+
+  <!-- Hairline horizontal baseline -->
+  <line x1="0" y1="10" x2="900" y2="10" stroke="#6E7681" stroke-opacity="0.35" stroke-width="0.75"/>
+
+  <!-- Subtle minimal central waveform -->
+  <path class="wave" d="M0 10 L320 10 Q340 10 352 7 T384 10 T416 13 T448 5 T480 15 T512 8 T544 10 Q560 10 580 10 L900 10" stroke="#6E7681" stroke-width="1" fill="none" stroke-linecap="round"/>
+
+  <!-- Gentle traveling monochrome node -->
+  <g class="node">
+    <circle cx="10" cy="10" r="2.2" fill="#6E7681"/>
+    <circle cx="10" cy="10" r="5" stroke="#6E7681" stroke-width="0.75" stroke-opacity="0.55" fill="none"/>
+  </g>
+</svg>
