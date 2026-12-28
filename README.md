@@ -45,24 +45,25 @@ Multi-modal forecasting pipeline predicting next-day `TLKM` closing prices by co
 - Fine-tuned IndoBERT achieved **80.98% accuracy** and **0.7946 macro-F1** on the test set (*Bullish* `0.8545`, *Bearish* `0.7898`, *Neutral* `0.7394`).
 - Evaluated LSTM scenarios using walk-forward validation (30-run random search, 10 seeds `42`–`51`) alongside **Diebold–Mariano** and binomial directional accuracy tests against a naive persistence baseline.
 
-#### 02. [Distributed Consumer Complaint Sentiment Pipeline](https://github.com/ridwanaryn/TugasBesarBigDATA)
+#### 02. [IndoStruct-SLM — QLoRA Structured Extraction & GGUF Benchmark](https://github.com/ridwanaryn/qlora-structured-extraction)
+`LLM Fine-Tuning` · `PyTorch` · `QLoRA` · `Qwen2.5-3B` · `llama.cpp` · `FastAPI`
+
+Domain-specific Small Language Model pipeline turning noisy Indonesian F&B/SMB customer chats (slang, typos, mid-message self-corrections, and prompt injections) into strictly validated **Pydantic v2 JSON**—built from a pure-PyTorch `LoRALinear` implementation through **4-bit NF4 QLoRA** (`-100` completion-only masking) to quantized **GGUF** serving.
+- Quantized fine-tuned `Qwen2.5-3B` (**`Q4_K_M`, 1.80 GB**) achieved **100% schema validity**, **1.000 intent macro-F1**, **0.995 item F1**, **90.0% slot exact match**, **0% hallucinations**, and **100% adversarial pass rate** on `test_gold`—outperforming a 4.6× larger 14B 4-bit teacher (`43.5%` slot EM) at **8.9× higher throughput** (`64.58 tok/s`) and **5× lower VRAM** (`2.32 GB`).
+- Benchmarked 8 model, quantization, and **GBNF** grammar variants deterministically, and packaged a production **FastAPI + CUDA `llama-cpp-python`** service with **`uv`** and Docker targeting consumer 6 GB GPUs.
+
+#### 03. [Distributed Consumer Complaint Sentiment Pipeline](https://github.com/ridwanaryn/TugasBesarBigDATA)
 `Big Data` · `Apache Spark` · `PySpark` · `MLlib` · `Parquet` · `TF-IDF`
 
 Scalable analytics and NLP workflow over the CFPB **Consumer Complaint Database**, built with distributed Spark DataFrames instead of single-node in-memory processing.
 - Engineered Spark optimizations with `repartition()`, `persist()`, and Parquet checkpointing to accelerate iterative runs.
 - Combined **VADER** sentiment labeling, **TF-IDF** feature extraction, and Spark MLlib classification comparing **Logistic Regression** and **Random Forest**.
 
-#### 03. [GEOFENCE-ALERT — Real-Time Hazard Radius System](https://github.com/ridwanaryn/GEOFENCE-ALERT)
+#### 04. [GEOFENCE-ALERT — Real-Time Hazard Radius System](https://github.com/ridwanaryn/GEOFENCE-ALERT)
 `Systems & Data` · `PostGIS` · `TypeScript` · `Next.js 15` · `Flutter` · `Docker`
 
 Location-based automatic hazard warning platform turning passive **MAGMA Indonesia** and **BMKG TEWS** geological feeds into proactive geofenced alerts and a live GIS command center.
 - Demonstrates end-to-end data-driven engineering beyond notebooks: spatial indexing in **PostGIS**, real-time **Fastify + Socket.IO** event delivery, **Next.js 15 + Leaflet** web GIS, and mobile client integration.
-
-#### 04. [Classical Machine Learning Classification Benchmark](https://github.com/ridwanaryn/Tugas-Besar-Kecerdasan-Artificial)
-`ML Fundamentals` · `Python` · `Scikit-learn` · `Pandas` · `NumPy`
-
-End-to-end tabular machine learning study covering missing-value imputation, outlier handling, ordinal/one-hot encoding, and feature scaling.
-- Benchmarked **KNN**, **Logistic Regression**, **Naive Bayes**, and **Decision Trees** using accuracy, precision, recall, F1-score, and ROC-AUC.
 
 <div align="center">
   <img src="./assets/divider-wave.svg" width="100%" alt="" />
